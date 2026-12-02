@@ -1,7 +1,8 @@
 Changes
 CONTRIBUTING
 lib/DateTime/Calendar/Julian.pm
-LICENSE
+LICENSE-Artistic
+LICENSE-GPL
 Makefile.PL
 MANIFEST
 META.json

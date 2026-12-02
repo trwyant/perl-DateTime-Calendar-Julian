@@ -232,7 +232,15 @@ Copyright (c) 2003 Eugene van der Pijll.  All rights reserved.
 Copyright (C) 2018-2022, 2026 Thomas R. Wyant, III
 
 This program is free software; you can redistribute it and/or modify it
-under the same terms as Perl itself.
+under the same terms as Perl itself. That is, either
+
+a) the GNU General Public License as published by the Free Software
+Foundation; either version 1, or (at your option) any later version, or
+
+b) the "Artistic License"
+
+For more details, see the full text of the licenses in the files
+F<LICENSE-Artistic> and F<LICENSE-GPL>.
 
 This program is distributed in the hope that it will be useful, but
 without any warranty; without even the implied warranty of
